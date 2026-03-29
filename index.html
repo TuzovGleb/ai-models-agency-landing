@@ -1,0 +1,782 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Models Agency — Создаём AI-инфлюенсеров, которые продают</title>
+  <meta name="description" content="Создаём AI-инфлюенсеров для брендов health, beauty и lifestyle. Полный цикл: стратегия, контент, дистрибуция, оптимизация. От $3K/мес.">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="AI Models Agency — AI-инфлюенсеры для вашего бренда">
+  <meta property="og:description" content="Создаём AI-персонажей, которые генерируют контент, растят аудиторию и приносят реальные продажи.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="img/pers1/hero.png">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="AI Models Agency">
+  <meta name="twitter:description" content="AI-инфлюенсеры, которые продают. Полный цикл от стратегии до оптимизации.">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            dark: { DEFAULT: '#1A1025', light: '#231533', lighter: '#2D1B45' },
+            accent: { DEFAULT: '#A855F7', deep: '#6B21A8', pink: '#EC4899' },
+            muted: '#9CA3AF',
+          },
+          fontFamily: {
+            heading: ['"Space Grotesk"', 'sans-serif'],
+            body: ['Inter', 'sans-serif'],
+          },
+        },
+      },
+    }
+  </script>
+
+  <!-- Custom Styles -->
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "AI Models Agency",
+    "description": "AI Influencer Marketing Agency — создаём виртуальных инфлюенсеров, которые продают",
+    "url": ""
+  }
+  </script>
+</head>
+<body class="bg-dark text-white font-body antialiased overflow-x-hidden">
+
+  <!-- ═══════════════════ HEADER ═══════════════════ -->
+  <header id="header" class="fixed top-0 left-0 w-full z-50 transition-all duration-300">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+      <a href="#" class="flex items-center gap-2 group">
+        <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-accent-deep to-accent-pink flex items-center justify-center text-white font-heading font-bold text-lg group-hover:shadow-lg group-hover:shadow-accent/30 transition-shadow">AI</div>
+        <span class="font-heading text-xl font-bold hidden sm:block">Models Agency</span>
+      </a>
+      <nav class="hidden md:flex items-center gap-8">
+        <a href="#solution" class="text-sm text-muted hover:text-white transition-colors">Как это работает</a>
+        <a href="#case" class="text-sm text-muted hover:text-white transition-colors">Кейсы</a>
+        <a href="#pricing" class="text-sm text-muted hover:text-white transition-colors">Услуги</a>
+        <a href="#faq" class="text-sm text-muted hover:text-white transition-colors">FAQ</a>
+      </nav>
+      <div class="flex items-center gap-4">
+        <a href="#contact" class="btn-primary text-sm px-6 py-2.5">Оставить заявку</a>
+        <button id="burger" class="md:hidden flex flex-col gap-1.5 p-2" aria-label="Меню">
+          <span class="w-6 h-0.5 bg-white transition-transform origin-center"></span>
+          <span class="w-6 h-0.5 bg-white transition-opacity"></span>
+          <span class="w-6 h-0.5 bg-white transition-transform origin-center"></span>
+        </button>
+      </div>
+    </div>
+    <div id="mobile-nav" class="md:hidden hidden bg-dark-light/95 backdrop-blur-xl border-t border-white/5">
+      <nav class="flex flex-col px-6 py-6 gap-4">
+        <a href="#solution" class="mobile-link text-muted hover:text-white transition-colors">Как это работает</a>
+        <a href="#case" class="mobile-link text-muted hover:text-white transition-colors">Кейс</a>
+        <a href="#pricing" class="mobile-link text-muted hover:text-white transition-colors">Услуги</a>
+        <a href="#faq" class="mobile-link text-muted hover:text-white transition-colors">FAQ</a>
+        <a href="#contact" class="mobile-link btn-primary text-center text-sm px-6 py-2.5 mt-2">Оставить заявку</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ═══════════════════ HERO ═══════════════════ -->
+    <section id="hero" class="relative min-h-screen flex items-center pt-20 overflow-hidden">
+      <!-- Background effects -->
+      <div class="absolute inset-0">
+        <div class="absolute inset-0 bg-gradient-to-b from-dark via-dark to-dark-light"></div>
+        <div class="hero-orb absolute top-1/4 -left-32 w-[500px] h-[500px] bg-accent-deep/30 rounded-full blur-[120px]"></div>
+        <div class="hero-orb absolute bottom-1/4 -right-32 w-[400px] h-[400px] bg-accent-pink/20 rounded-full blur-[120px]"></div>
+        <div class="absolute inset-0 bg-[url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNjAiIGhlaWdodD0iNjAiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PGRlZnM+PHBhdHRlcm4gaWQ9ImdyaWQiIHdpZHRoPSI2MCIgaGVpZ2h0PSI2MCIgcGF0dGVyblVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+PHBhdGggZD0iTSA2MCAwIEwgMCAwIDAgNjAiIGZpbGw9Im5vbmUiIHN0cm9rZT0icmdiYSgyNTUsMjU1LDI1NSwwLjAzKSIgc3Ryb2tlLXdpZHRoPSIxIi8+PC9wYXR0ZXJuPjwvZGVmcz48cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBmaWxsPSJ1cmwoI2dyaWQpIi8+PC9zdmc+')] opacity-60"></div>
+      </div>
+
+      <div class="relative max-w-7xl mx-auto px-6 w-full">
+        <div class="grid lg:grid-cols-2 gap-12 items-center">
+          <!-- Text -->
+          <div class="reveal">
+            <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/5 border border-white/10 text-sm text-muted mb-8">
+              <span class="w-2 h-2 rounded-full bg-green-400 animate-pulse"></span>
+              Принимаем новых клиентов
+            </div>
+            <h1 class="font-heading text-5xl sm:text-6xl lg:text-7xl font-bold leading-[1.1] mb-6">
+              Ваш лучший продавец
+              <span class="bg-gradient-to-r from-accent to-accent-pink bg-clip-text text-transparent"> ещё не существует</span>
+              — пока
+            </h1>
+            <p class="text-lg sm:text-xl text-muted max-w-xl mb-10 leading-relaxed">
+              Мы создаём AI-инфлюенсеров, которые генерируют контент, наращивают аудиторию и приносят реальные продажи вашему бренду — 24/7, на автопилоте.
+            </p>
+            <div class="flex flex-wrap gap-4 mb-12">
+              <a href="#contact" class="btn-primary text-base px-8 py-4 group">
+                Начать сейчас
+                <svg class="inline-block w-5 h-5 ml-2 group-hover:translate-x-1 transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+              </a>
+              <a href="#solution" class="btn-secondary text-base px-8 py-4">Как это работает</a>
+            </div>
+            <div class="flex items-center gap-6 text-muted/60">
+              <span class="text-xs uppercase tracking-wider">Платформы:</span>
+              <div class="flex items-center gap-4">
+                <span class="platform-badge">Instagram</span>
+                <span class="platform-badge">TikTok</span>
+                <span class="platform-badge">Threads</span>
+                <span class="platform-badge">Facebook</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Hero visual — real photo -->
+          <div class="relative reveal reveal-delay-200 hidden lg:block">
+            <div class="relative">
+              <div class="hero-card relative rounded-3xl overflow-hidden border border-white/10 bg-dark-light/50 backdrop-blur-sm aspect-[3/4] max-w-md mx-auto">
+                <img src="img/pers1/hero.png" alt="AI-инфлюенсер — виртуальный персонаж для продвижения бренда" class="absolute inset-0 w-full h-full object-cover">
+                <!-- Overlay -->
+                <div class="absolute inset-0 bg-gradient-to-t from-dark/80 via-transparent to-transparent"></div>
+                <!-- Floating stats -->
+                <div class="absolute top-6 right-6 glass-card px-4 py-3 rounded-2xl animate-float">
+                  <p class="text-2xl font-bold text-accent">4.5M</p>
+                  <p class="text-xs text-muted">просмотров/мес</p>
+                </div>
+                <div class="absolute bottom-8 left-6 glass-card px-4 py-3 rounded-2xl animate-float-delay">
+                  <p class="text-2xl font-bold text-accent-pink">$45K</p>
+                  <p class="text-xs text-muted">выручка/мес</p>
+                </div>
+                <!-- Bottom label -->
+                <div class="absolute bottom-8 right-6 text-right">
+                  <p class="font-heading font-bold text-lg">AI Persona</p>
+                  <p class="text-muted text-sm">Амбассадор бренда 24/7</p>
+                </div>
+              </div>
+              <div class="absolute -inset-4 bg-gradient-to-r from-accent-deep/20 to-accent-pink/20 rounded-3xl blur-2xl -z-10"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Scroll indicator -->
+      <div class="absolute bottom-8 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2 text-muted/40 animate-bounce">
+        <span class="text-xs">Листайте</span>
+        <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 14l-7 7m0 0l-7-7"/></svg>
+      </div>
+    </section>
+
+    <!-- ═══════════════════ PAIN POINTS ═══════════════════ -->
+    <section id="pain" class="py-24 sm:py-32 bg-dark-light relative">
+      <div class="max-w-7xl mx-auto px-6">
+        <div class="text-center mb-16 reveal">
+          <span class="inline-block text-accent text-sm font-semibold tracking-wider uppercase mb-4">Проблема</span>
+          <h2 class="font-heading text-3xl sm:text-4xl lg:text-5xl font-bold mb-6">
+            Старая модель инфлюенс-маркетинга <span class="text-accent-pink">сломана</span>
+          </h2>
+          <p class="text-muted text-lg max-w-2xl mx-auto">Бренды тратят больше и получают меньше. Вот почему традиционный инфлюенс-маркетинг больше не масштабируется.</p>
+        </div>
+
+        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          <div class="pain-card reveal">
+            <div class="pain-icon">
+              <svg class="w-7 h-7" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M12 6v12m-3-2.818l.879.659c1.171.879 3.07.879 4.242 0 1.172-.879 1.172-2.303 0-3.182C13.536 12.219 12.768 12 12 12c-.725 0-1.45-.22-2.003-.659-1.106-.879-1.106-2.303 0-3.182s2.9-.879 4.006 0l.415.33M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+            </div>
+            <h3 class="font-semibold text-lg mb-2">Дорого и непредсказуемо</h3>
+            <p class="text-muted text-sm leading-relaxed">Живые инфлюенсеры берут дорого без гарантий результата. Затраты растут, а ROI стоит на месте.</p>
+          </div>
+          <div class="pain-card reveal reveal-delay-100">
+            <div class="pain-icon">
+              <svg class="w-7 h-7" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M9.75 9.75l4.5 4.5m0-4.5l-4.5 4.5M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+            </div>
+            <h3 class="font-semibold text-lg mb-2">Нет контроля над контентом</h3>
+            <p class="text-muted text-sm leading-relaxed">Срыв дедлайнов, отход от бренда, личные скандалы. Вы строите на чужом фундаменте.</p>
+          </div>
+          <div class="pain-card reveal reveal-delay-200">
+            <div class="pain-icon">
+              <svg class="w-7 h-7" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M3.75 3.75v4.5m0-4.5h4.5m-4.5 0L9 9M3.75 20.25v-4.5m0 4.5h4.5m-4.5 0L9 15M20.25 3.75h-4.5m4.5 0v4.5m0-4.5L15 9m5.25 11.25h-4.5m4.5 0v-4.5m0 4.5L15 15"/></svg>
+            </div>
+            <h3 class="font-semibold text-lg mb-2">Невозможно масштабировать</h3>
+            <p class="text-muted text-sm leading-relaxed">Масштабирование = больше людей, контрактов, хаоса. Рост упирается в человеческий потолок.</p>
+          </div>
+          <div class="pain-card reveal reveal-delay-300">
+            <div class="pain-icon">
+              <svg class="w-7 h-7" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M3 13.125C3 12.504 3.504 12 4.125 12h2.25c.621 0 1.125.504 1.125 1.125v6.75C7.5 20.496 6.996 21 6.375 21h-2.25A1.125 1.125 0 013 19.875v-6.75zM9.75 8.625c0-.621.504-1.125 1.125-1.125h2.25c.621 0 1.125.504 1.125 1.125v11.25c0 .621-.504 1.125-1.125 1.125h-2.25a1.125 1.125 0 01-1.125-1.125V8.625zM16.5 4.125c0-.621.504-1.125 1.125-1.125h2.25C20.496 3 21 3.504 21 4.125v15.75c0 .621-.504 1.125-1.125 1.125h-2.25a1.125 1.125 0 01-1.125-1.125V4.125z"/></svg>
+            </div>
+            <h3 class="font-semibold text-lg mb-2">Мизерный результат</h3>
+            <p class="text-muted text-sm leading-relaxed">10 инфлюенсеров, 10 разных стилей, минимальный охват. Математика просто не сходится.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════ SOLUTION ═══════════════════ -->
+    <section id="solution" class="py-24 sm:py-32 relative">
+      <div class="max-w-7xl mx-auto px-6">
+        <div class="text-center mb-16 reveal">
+          <span class="inline-block text-accent text-sm font-semibold tracking-wider uppercase mb-4">Наш подход</span>
+          <h2 class="font-heading text-3xl sm:text-4xl lg:text-5xl font-bold mb-6">
+            AI-инфлюенсеры. Полный контроль. <span class="bg-gradient-to-r from-accent to-accent-pink bg-clip-text text-transparent">Реальные продажи.</span>
+          </h2>
+          <p class="text-muted text-lg max-w-2xl mx-auto">От создания персонажа до оптимизации выручки — мы берём всё на себя, чтобы вы могли сфокусироваться на продукте.</p>
+        </div>
+
+        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-8">
+          <div class="step-card reveal">
+            <div class="step-number">01</div>
+            <div class="step-icon-wrap">
+              <svg class="w-8 h-8" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M9.53 16.122a3 3 0 00-5.78 1.128 2.25 2.25 0 01-2.4 2.245 4.5 4.5 0 008.4-2.245c0-.399-.078-.78-.22-1.128zm0 0a15.998 15.998 0 003.388-1.62m-5.043-.025a15.994 15.994 0 011.622-3.395m3.42 3.42a15.995 15.995 0 004.764-4.648l3.876-5.814a1.151 1.151 0 00-1.597-1.597L14.146 6.32a15.996 15.996 0 00-4.649 4.763m3.42 3.42a6.776 6.776 0 00-3.42-3.42"/></svg>
+            </div>
+            <h3 class="font-heading font-bold text-xl mb-3">Стратегия</h3>
+            <p class="text-muted text-sm leading-relaxed">Анализируем нишу и аудиторию, проектируем AI-персонажа: возраст, внешность, голос, характер.</p>
+          </div>
+          <div class="step-card reveal reveal-delay-100">
+            <div class="step-number">02</div>
+            <div class="step-icon-wrap">
+              <svg class="w-8 h-8" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M9.813 15.904L9 18.75l-.813-2.846a4.5 4.5 0 00-3.09-3.09L2.25 12l2.846-.813a4.5 4.5 0 003.09-3.09L9 5.25l.813 2.846a4.5 4.5 0 003.09 3.09L15.75 12l-2.846.813a4.5 4.5 0 00-3.09 3.09zM18.259 8.715L18 9.75l-.259-1.035a3.375 3.375 0 00-2.455-2.456L14.25 6l1.036-.259a3.375 3.375 0 002.455-2.456L18 2.25l.259 1.035a3.375 3.375 0 002.455 2.456L21.75 6l-1.036.259a3.375 3.375 0 00-2.455 2.456zM16.894 20.567L16.5 21.75l-.394-1.183a2.25 2.25 0 00-1.423-1.423L13.5 18.75l1.183-.394a2.25 2.25 0 001.423-1.423l.394-1.183.394 1.183a2.25 2.25 0 001.423 1.423l1.183.394-1.183.394a2.25 2.25 0 00-1.423 1.423z"/></svg>
+            </div>
+            <h3 class="font-heading font-bold text-xl mb-3">Генерация</h3>
+            <p class="text-muted text-sm leading-relaxed">AI-генерация фотореалистичных изображений, коротких видео и голоса — всё консистентно, всё в бренде.</p>
+          </div>
+          <div class="step-card reveal reveal-delay-200">
+            <div class="step-number">03</div>
+            <div class="step-icon-wrap">
+              <svg class="w-8 h-8" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M7.5 7.5h-.75A2.25 2.25 0 004.5 9.75v7.5a2.25 2.25 0 002.25 2.25h7.5a2.25 2.25 0 002.25-2.25v-7.5a2.25 2.25 0 00-2.25-2.25h-.75m0-3l-3-3m0 0l-3 3m3-3v11.25m6-2.25h.75a2.25 2.25 0 012.25 2.25v7.5a2.25 2.25 0 01-2.25 2.25h-7.5a2.25 2.25 0 01-2.25-2.25v-7.5a2.25 2.25 0 012.25-2.25H12"/></svg>
+            </div>
+            <h3 class="font-heading font-bold text-xl mb-3">Контент и дистрибуция</h3>
+            <p class="text-muted text-sm leading-relaxed">60+ единиц контента в месяц по Instagram, TikTok, Threads и Facebook. Полностью под ключ.</p>
+          </div>
+          <div class="step-card reveal reveal-delay-300">
+            <div class="step-number">04</div>
+            <div class="step-icon-wrap">
+              <svg class="w-8 h-8" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M3.75 3v11.25A2.25 2.25 0 006 16.5h2.25M3.75 3h-1.5m1.5 0h16.5m0 0h1.5m-1.5 0v11.25A2.25 2.25 0 0118 16.5h-2.25m-7.5 0h7.5m-7.5 0l-1 3m8.5-3l1 3m0 0l.5 1.5m-.5-1.5h-9.5m0 0l-.5 1.5m.75-9l3-3 2.148 2.148A12.061 12.061 0 0116.5 7.605"/></svg>
+            </div>
+            <h3 class="font-heading font-bold text-xl mb-3">Оптимизация</h3>
+            <p class="text-muted text-sm leading-relaxed">A/B-тесты хуков, визуалов, офферов. Еженедельные отчёты. Масштабирование на основе данных.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════ CASE STUDY ═══════════════════ -->
+    <section id="case" class="py-24 sm:py-32 bg-dark-light relative overflow-hidden">
+      <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-accent-deep/10 rounded-full blur-[150px]"></div>
+
+      <div class="relative max-w-7xl mx-auto px-6">
+        <div class="text-center mb-16 reveal">
+          <span class="inline-block text-accent text-sm font-semibold tracking-wider uppercase mb-4">Кейс</span>
+          <h2 class="font-heading text-3xl sm:text-4xl lg:text-5xl font-bold mb-6">
+            Кейс: <span class="bg-gradient-to-r from-accent to-accent-pink bg-clip-text text-transparent">NutraHarmony</span>
+          </h2>
+          <p class="text-muted text-lg max-w-2xl mx-auto">Бренд БАДов (США). Два AI-персонажа. Четыре платформы. Реальные результаты в процессе.</p>
+        </div>
+
+        <div class="grid lg:grid-cols-3 gap-8">
+          <!-- Persona 1 -->
+          <div class="case-persona-card reveal">
+            <div class="aspect-[3/4] rounded-2xl overflow-hidden relative group">
+              <img src="img/pers1/beach.jpeg" alt="AI-персонаж Latina — виртуальная модель NutraHarmony" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+              <div class="absolute inset-0 bg-gradient-to-t from-dark/80 via-transparent to-transparent"></div>
+              <div class="absolute top-4 right-4 px-3 py-1 rounded-full bg-accent/20 backdrop-blur-sm text-accent text-xs font-semibold">Активна</div>
+              <div class="absolute bottom-6 left-6">
+                <p class="font-heading font-bold text-xl">Персонаж 1</p>
+                <p class="text-muted text-sm">Latina, 48 лет</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Metrics -->
+          <div class="flex flex-col gap-6 reveal reveal-delay-100">
+            <div class="glass-card-solid rounded-2xl p-6 flex-1">
+              <p class="text-muted text-sm mb-1">Ниша</p>
+              <p class="font-heading font-bold text-xl">БАДы (США)</p>
+            </div>
+            <div class="glass-card-solid rounded-2xl p-6 flex-1">
+              <p class="text-muted text-sm mb-1">Платформы</p>
+              <div class="flex flex-wrap gap-2 mt-2">
+                <span class="px-3 py-1 rounded-full bg-accent/10 text-accent text-sm font-medium">Instagram</span>
+                <span class="px-3 py-1 rounded-full bg-accent/10 text-accent text-sm font-medium">TikTok</span>
+                <span class="px-3 py-1 rounded-full bg-accent/10 text-accent text-sm font-medium">Threads</span>
+                <span class="px-3 py-1 rounded-full bg-accent/10 text-accent text-sm font-medium">Facebook</span>
+              </div>
+            </div>
+            <div class="glass-card-solid rounded-2xl p-6 flex-1">
+              <p class="text-muted text-sm mb-1">AI-персонажи</p>
+              <p class="font-heading font-bold text-xl">2 персонажа</p>
+              <p class="text-muted text-sm mt-1">Latina 48 лет + Американка 72 года</p>
+            </div>
+            <div class="glass-card-solid rounded-2xl p-6 flex-1 border border-accent/30">
+              <p class="text-muted text-sm mb-1">Статус</p>
+              <div class="flex items-center gap-2 mt-1">
+                <span class="w-2 h-2 rounded-full bg-green-400 animate-pulse"></span>
+                <p class="font-heading font-bold text-lg text-accent">В работе</p>
+              </div>
+              <p class="text-muted text-xs mt-2">Метрики скоро появятся — следите за обновлениями</p>
+            </div>
+          </div>
+
+          <!-- Persona 2 -->
+          <div class="case-persona-card reveal reveal-delay-200">
+            <div class="aspect-[3/4] rounded-2xl overflow-hidden relative group">
+              <img src="img/pers2/grandma.jpg" alt="AI-персонаж Американка 72 года — виртуальная модель NutraHarmony" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+              <div class="absolute inset-0 bg-gradient-to-t from-dark/80 via-transparent to-transparent"></div>
+              <div class="absolute top-4 right-4 px-3 py-1 rounded-full bg-accent/20 backdrop-blur-sm text-accent text-xs font-semibold">Активна</div>
+              <div class="absolute bottom-6 left-6">
+                <p class="font-heading font-bold text-xl">Персонаж 2</p>
+                <p class="text-muted text-sm">Американка, 72 года</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Photo gallery strip -->
+        <div class="mt-12 grid grid-cols-2 md:grid-cols-4 gap-4 reveal">
+          <div class="aspect-square rounded-xl overflow-hidden">
+            <img src="img/pers1/night.jpeg" alt="AI-инфлюенсер на улице ночного города" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500">
+          </div>
+          <div class="aspect-square rounded-xl overflow-hidden">
+            <img src="img/pers1/products.jpeg" alt="AI-инфлюенсер с продуктами NutraHarmony" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500">
+          </div>
+          <div class="aspect-square rounded-xl overflow-hidden">
+            <img src="img/pers1/kitchen.jpeg" alt="AI-инфлюенсер на кухне — lifestyle контент" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500">
+          </div>
+          <div class="aspect-square rounded-xl overflow-hidden">
+            <img src="img/pers1/closeup.jpeg" alt="AI-инфлюенсер — крупный план с продуктом" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════ CASE STUDY 2: CAVIAR ═══════════════════ -->
+    <section id="case-caviar" class="py-24 sm:py-32 relative overflow-hidden">
+      <div class="absolute top-1/2 right-0 w-[500px] h-[500px] bg-accent-pink/8 rounded-full blur-[150px]"></div>
+
+      <div class="relative max-w-7xl mx-auto px-6">
+        <div class="text-center mb-16 reveal">
+          <span class="inline-block text-accent text-sm font-semibold tracking-wider uppercase mb-4">Кейс #2</span>
+          <h2 class="font-heading text-3xl sm:text-4xl lg:text-5xl font-bold mb-6">
+            Кейс: <span class="bg-gradient-to-r from-accent to-accent-pink bg-clip-text text-transparent">Caviar</span>
+          </h2>
+          <p class="text-muted text-lg max-w-2xl mx-auto">Luxury-бренд телефонов премиум-сегмента. AI-модель для продвижения эксклюзивных устройств.</p>
+        </div>
+
+        <div class="grid lg:grid-cols-2 gap-8 items-center mb-12">
+          <!-- Main persona photo -->
+          <div class="reveal">
+            <div class="aspect-[3/4] rounded-2xl overflow-hidden relative group max-w-md mx-auto">
+              <img src="img/caviar/model-red.jpeg" alt="AI-модель Caviar с luxury телефоном" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+              <div class="absolute inset-0 bg-gradient-to-t from-dark/80 via-transparent to-transparent"></div>
+              <div class="absolute top-4 right-4 px-3 py-1 rounded-full bg-accent/20 backdrop-blur-sm text-accent text-xs font-semibold">Активна</div>
+              <div class="absolute bottom-6 left-6">
+                <p class="font-heading font-bold text-xl">AI-модель Caviar</p>
+                <p class="text-muted text-sm">Luxury & Fashion</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Info cards -->
+          <div class="flex flex-col gap-6 reveal reveal-delay-100">
+            <div class="glass-card-solid rounded-2xl p-6">
+              <p class="text-muted text-sm mb-1">Ниша</p>
+              <p class="font-heading font-bold text-xl">Luxury телефоны премиум-класса</p>
+            </div>
+            <div class="glass-card-solid rounded-2xl p-6">
+              <p class="text-muted text-sm mb-1">Позиционирование</p>
+              <p class="font-heading font-bold text-xl">Premium / Fashion / Lifestyle</p>
+              <p class="text-muted text-sm mt-1">AI-модель в роли амбассадора бренда</p>
+            </div>
+            <div class="glass-card-solid rounded-2xl p-6">
+              <p class="text-muted text-sm mb-1">Контент</p>
+              <div class="flex flex-wrap gap-2 mt-2">
+                <span class="px-3 py-1 rounded-full bg-accent/10 text-accent text-sm font-medium">Фотосессии с продуктом</span>
+                <span class="px-3 py-1 rounded-full bg-accent/10 text-accent text-sm font-medium">Lifestyle</span>
+                <span class="px-3 py-1 rounded-full bg-accent-pink/10 text-accent-pink text-sm font-medium">Product shots</span>
+              </div>
+            </div>
+            <div class="glass-card-solid rounded-2xl p-6 border border-accent/30">
+              <p class="text-muted text-sm mb-1">Статус</p>
+              <div class="flex items-center gap-2 mt-1">
+                <span class="w-2 h-2 rounded-full bg-green-400 animate-pulse"></span>
+                <p class="font-heading font-bold text-lg text-accent">В работе</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Caviar photo gallery -->
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-4 reveal">
+          <div class="aspect-square rounded-xl overflow-hidden">
+            <img src="img/caviar/dinner.jpeg" alt="AI-модель Caviar на вечернем ужине" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500">
+          </div>
+          <div class="aspect-square rounded-xl overflow-hidden">
+            <img src="img/caviar/phone-black.jpeg" alt="Caviar Sovereign — luxury телефон премиум-класса" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500">
+          </div>
+          <div class="aspect-square rounded-xl overflow-hidden">
+            <img src="img/caviar/model-selfie.jpeg" alt="AI-модель с luxury телефоном Caviar — селфи" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500">
+          </div>
+          <div class="aspect-square rounded-xl overflow-hidden">
+            <img src="img/caviar/phone-gold.jpeg" alt="Caviar Sovereign Gold — premium телефон" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════ ECONOMICS ═══════════════════ -->
+    <section id="economics" class="py-24 sm:py-32 relative">
+      <div class="max-w-7xl mx-auto px-6">
+        <div class="text-center mb-16 reveal">
+          <span class="inline-block text-accent text-sm font-semibold tracking-wider uppercase mb-4">Цифры</span>
+          <h2 class="font-heading text-3xl sm:text-4xl lg:text-5xl font-bold mb-6">
+            Экономика <span class="bg-gradient-to-r from-accent to-accent-pink bg-clip-text text-transparent">AI-инфлюенсинга</span>
+          </h2>
+        </div>
+
+        <!-- Funnel -->
+        <div class="grid grid-cols-2 md:grid-cols-5 gap-4 mb-16 reveal">
+          <div class="funnel-card">
+            <p class="font-heading text-3xl sm:text-4xl font-bold text-white counter" data-target="100000" data-suffix="K" data-display="100">0</p>
+            <p class="text-muted text-sm mt-1">Подписчиков</p>
+          </div>
+          <div class="funnel-card">
+            <p class="font-heading text-3xl sm:text-4xl font-bold text-white counter" data-target="4500000" data-suffix="M" data-display="4.5">0</p>
+            <p class="text-muted text-sm mt-1">Просмотров/мес</p>
+          </div>
+          <div class="funnel-card">
+            <p class="font-heading text-3xl sm:text-4xl font-bold text-white counter" data-target="18000" data-suffix="K" data-display="18">0</p>
+            <p class="text-muted text-sm mt-1">Переходов</p>
+          </div>
+          <div class="funnel-card">
+            <p class="font-heading text-3xl sm:text-4xl font-bold text-accent counter" data-target="450" data-suffix="+" data-display="450">0</p>
+            <p class="text-muted text-sm mt-1">Покупок</p>
+          </div>
+          <div class="funnel-card col-span-2 md:col-span-1 border-accent/30">
+            <p class="font-heading text-3xl sm:text-4xl font-bold bg-gradient-to-r from-accent to-accent-pink bg-clip-text text-transparent">$25-60K</p>
+            <p class="text-muted text-sm mt-1">Выручка/мес</p>
+          </div>
+        </div>
+
+        <!-- Comparison -->
+        <div class="grid md:grid-cols-2 gap-8 max-w-4xl mx-auto reveal">
+          <div class="compare-card border-accent/30">
+            <div class="flex items-center gap-3 mb-6">
+              <div class="w-12 h-12 rounded-xl bg-accent/20 flex items-center justify-center">
+                <svg class="w-6 h-6 text-accent" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M9.813 15.904L9 18.75l-.813-2.846a4.5 4.5 0 00-3.09-3.09L2.25 12l2.846-.813a4.5 4.5 0 003.09-3.09L9 5.25l.813 2.846a4.5 4.5 0 003.09 3.09L15.75 12l-2.846.813a4.5 4.5 0 00-3.09 3.09z"/></svg>
+              </div>
+              <div>
+                <h3 class="font-heading font-bold text-lg">AI-инфлюенсер</h3>
+                <p class="text-accent text-sm font-semibold">Рекомендуем</p>
+              </div>
+            </div>
+            <p class="font-heading text-4xl font-bold mb-1">$3K<span class="text-lg text-muted font-normal">/мес</span></p>
+            <p class="text-muted text-sm mb-6">Полный цикл управления</p>
+            <ul class="space-y-3">
+              <li class="flex items-center gap-3 text-sm"><svg class="w-5 h-5 text-accent flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5"/></svg>Полный контроль контента</li>
+              <li class="flex items-center gap-3 text-sm"><svg class="w-5 h-5 text-accent flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5"/></svg>60+ постов/месяц</li>
+              <li class="flex items-center gap-3 text-sm"><svg class="w-5 h-5 text-accent flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5"/></svg>Бесконечное масштабирование</li>
+              <li class="flex items-center gap-3 text-sm"><svg class="w-5 h-5 text-accent flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5"/></svg>Доступность 24/7</li>
+              <li class="flex items-center gap-3 text-sm"><svg class="w-5 h-5 text-accent flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5"/></svg>Без скандалов и задержек</li>
+            </ul>
+          </div>
+          <div class="compare-card border-white/10 opacity-70">
+            <div class="flex items-center gap-3 mb-6">
+              <div class="w-12 h-12 rounded-xl bg-white/10 flex items-center justify-center">
+                <svg class="w-6 h-6 text-muted" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M15.75 6a3.75 3.75 0 11-7.5 0 3.75 3.75 0 017.5 0zM4.501 20.118a7.5 7.5 0 0114.998 0A17.933 17.933 0 0112 21.75c-2.676 0-5.216-.584-7.499-1.632z"/></svg>
+              </div>
+              <div>
+                <h3 class="font-heading font-bold text-lg">Живой инфлюенсер</h3>
+                <p class="text-muted text-sm">Традиционный подход</p>
+              </div>
+            </div>
+            <p class="font-heading text-4xl font-bold mb-1">$10-15K<span class="text-lg text-muted font-normal">/мес</span></p>
+            <p class="text-muted text-sm mb-6">Агентские комиссии</p>
+            <ul class="space-y-3">
+              <li class="flex items-center gap-3 text-sm text-muted"><svg class="w-5 h-5 text-muted/50 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>Ограниченный контроль</li>
+              <li class="flex items-center gap-3 text-sm text-muted"><svg class="w-5 h-5 text-muted/50 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>5-10 постов/месяц</li>
+              <li class="flex items-center gap-3 text-sm text-muted"><svg class="w-5 h-5 text-muted/50 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>Потолок в людях</li>
+              <li class="flex items-center gap-3 text-sm text-muted"><svg class="w-5 h-5 text-muted/50 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>Нестабильное качество</li>
+              <li class="flex items-center gap-3 text-sm text-muted"><svg class="w-5 h-5 text-muted/50 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>Непредсказуемый результат</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════ PRICING ═══════════════════ -->
+    <section id="pricing" class="py-24 sm:py-32 bg-dark-light relative">
+      <div class="max-w-7xl mx-auto px-6">
+        <div class="text-center mb-16 reveal">
+          <span class="inline-block text-accent text-sm font-semibold tracking-wider uppercase mb-4">Что входит</span>
+          <h2 class="font-heading text-3xl sm:text-4xl lg:text-5xl font-bold">Что вы получаете</h2>
+        </div>
+
+        <div class="max-w-3xl mx-auto reveal">
+          <div class="pricing-card relative overflow-hidden">
+            <div class="absolute -top-24 -right-24 w-48 h-48 bg-accent/20 rounded-full blur-[80px]"></div>
+            <div class="absolute -bottom-24 -left-24 w-48 h-48 bg-accent-pink/20 rounded-full blur-[80px]"></div>
+
+            <div class="relative">
+              <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10">
+                <div>
+                  <p class="text-muted text-sm mb-2">Полный цикл управления AI-инфлюенсером</p>
+                  <div class="flex items-baseline gap-2">
+                    <span class="font-heading text-5xl sm:text-6xl font-bold">$3,000</span>
+                    <span class="text-muted text-lg">/мес</span>
+                  </div>
+                </div>
+                <a href="#contact" class="btn-primary px-8 py-4 text-base text-center">Обсудить</a>
+              </div>
+
+              <div class="h-px bg-gradient-to-r from-transparent via-white/10 to-transparent mb-10"></div>
+
+              <div class="grid sm:grid-cols-2 gap-x-8 gap-y-5">
+                <div class="flex items-start gap-3">
+                  <div class="mt-1 w-6 h-6 rounded-lg bg-accent/20 flex items-center justify-center flex-shrink-0">
+                    <svg class="w-4 h-4 text-accent" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5"/></svg>
+                  </div>
+                  <div>
+                    <p class="font-semibold">60+ единиц контента/мес</p>
+                    <p class="text-muted text-sm">Фото, рилсы, сторис, карусели</p>
+                  </div>
+                </div>
+                <div class="flex items-start gap-3">
+                  <div class="mt-1 w-6 h-6 rounded-lg bg-accent/20 flex items-center justify-center flex-shrink-0">
+                    <svg class="w-4 h-4 text-accent" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5"/></svg>
+                  </div>
+                  <div>
+                    <p class="font-semibold">2-4 управляемых аккаунта</p>
+                    <p class="text-muted text-sm">Instagram, TikTok, Threads</p>
+                  </div>
+                </div>
+                <div class="flex items-start gap-3">
+                  <div class="mt-1 w-6 h-6 rounded-lg bg-accent/20 flex items-center justify-center flex-shrink-0">
+                    <svg class="w-4 h-4 text-accent" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5"/></svg>
+                  </div>
+                  <div>
+                    <p class="font-semibold">A/B-тестирование</p>
+                    <p class="text-muted text-sm">Хуки, визуал, офферы — всё тестируем</p>
+                  </div>
+                </div>
+                <div class="flex items-start gap-3">
+                  <div class="mt-1 w-6 h-6 rounded-lg bg-accent/20 flex items-center justify-center flex-shrink-0">
+                    <svg class="w-4 h-4 text-accent" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5"/></svg>
+                  </div>
+                  <div>
+                    <p class="font-semibold">Еженедельные отчёты</p>
+                    <p class="text-muted text-sm">Прозрачная аналитика и инсайты</p>
+                  </div>
+                </div>
+                <div class="flex items-start gap-3">
+                  <div class="mt-1 w-6 h-6 rounded-lg bg-accent/20 flex items-center justify-center flex-shrink-0">
+                    <svg class="w-4 h-4 text-accent" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5"/></svg>
+                  </div>
+                  <div>
+                    <p class="font-semibold">Стратегия и оптимизация</p>
+                    <p class="text-muted text-sm">Непрерывный цикл улучшений</p>
+                  </div>
+                </div>
+                <div class="flex items-start gap-3">
+                  <div class="mt-1 w-6 h-6 rounded-lg bg-accent/20 flex items-center justify-center flex-shrink-0">
+                    <svg class="w-4 h-4 text-accent" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5"/></svg>
+                  </div>
+                  <div>
+                    <p class="font-semibold">Выделенная поддержка</p>
+                    <p class="text-muted text-sm">Прямая связь с вашей командой</p>
+                  </div>
+                </div>
+              </div>
+
+              <p class="text-center text-muted text-sm mt-10">Детали обсуждаем на звонке. Стоимость может варьироваться в зависимости от ниши и объёма.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════ FAQ ═══════════════════ -->
+    <section id="faq" class="py-24 sm:py-32 relative">
+      <div class="max-w-3xl mx-auto px-6">
+        <div class="text-center mb-16 reveal">
+          <span class="inline-block text-accent text-sm font-semibold tracking-wider uppercase mb-4">FAQ</span>
+          <h2 class="font-heading text-3xl sm:text-4xl lg:text-5xl font-bold">Частые вопросы</h2>
+        </div>
+
+        <div class="space-y-4 reveal">
+          <div class="faq-item">
+            <button class="faq-btn" aria-expanded="false">
+              <span>Это вообще легально?</span>
+              <svg class="faq-chevron w-5 h-5 text-muted transition-transform duration-300" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19.5 8.25l-7.5 7.5-7.5-7.5"/></svg>
+            </button>
+            <div class="faq-answer">
+              <p>Да. Весь AI-контент раскрывается в описании аккаунта. Мы следуем правилам платформ и обеспечиваем полную прозрачность. Это растущая и легитимная индустрия.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-btn" aria-expanded="false">
+              <span>Какие платформы вы покрываете?</span>
+              <svg class="faq-chevron w-5 h-5 text-muted transition-transform duration-300" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19.5 8.25l-7.5 7.5-7.5-7.5"/></svg>
+            </button>
+            <div class="faq-answer">
+              <p>Мы ведём присутствие в Instagram, TikTok, Threads и Facebook. Для каждой платформы создаётся уникальный контент, оптимизированный под её алгоритм и аудиторию.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-btn" aria-expanded="false">
+              <span>Как быстро будут результаты?</span>
+              <svg class="faq-chevron w-5 h-5 text-muted transition-transform duration-300" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19.5 8.25l-7.5 7.5-7.5-7.5"/></svg>
+            </button>
+            <div class="faq-answer">
+              <p>Первые подписчики и вовлечённость — за 2-4 недели. Монетизация обычно включается на 2-3 месяце. Мы ставим реалистичные ожидания и агрессивно оптимизируем с первого дня.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-btn" aria-expanded="false">
+              <span>С какими нишами вы работаете?</span>
+              <svg class="faq-chevron w-5 h-5 text-muted transition-transform duration-300" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19.5 8.25l-7.5 7.5-7.5-7.5"/></svg>
+            </button>
+            <div class="faq-answer">
+              <p>Health, beauty, БАДы и lifestyle дают лучшие результаты. Мы открыты к другим нишам — давайте обсудим ваш конкретный кейс на звонке.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-btn" aria-expanded="false">
+              <span>А если не сработает?</span>
+              <svg class="faq-chevron w-5 h-5 text-muted transition-transform duration-300" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19.5 8.25l-7.5 7.5-7.5-7.5"/></svg>
+            </button>
+            <div class="faq-answer">
+              <p>На 3-м месяце — контрольная точка для оценки результатов. Если метрики не растут — меняем стратегию, персонажей или подход. Никаких долгосрочных контрактов.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-btn" aria-expanded="false">
+              <span>Как устроена оплата?</span>
+              <svg class="faq-chevron w-5 h-5 text-muted transition-transform duration-300" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19.5 8.25l-7.5 7.5-7.5-7.5"/></svg>
+            </button>
+            <div class="faq-answer">
+              <p>Фиксированная ежемесячная оплата на старте. Когда выходим на стабильные продажи — переходим на модель «фикс + процент от выручки». Так наши интересы полностью совпадают с вашими.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════ CONTACT ═══════════════════ -->
+    <section id="contact" class="py-24 sm:py-32 bg-dark-light relative overflow-hidden">
+      <div class="absolute top-0 left-1/4 w-[500px] h-[500px] bg-accent-deep/15 rounded-full blur-[150px]"></div>
+      <div class="absolute bottom-0 right-1/4 w-[400px] h-[400px] bg-accent-pink/10 rounded-full blur-[150px]"></div>
+
+      <div class="relative max-w-4xl mx-auto px-6">
+        <div class="text-center mb-12 reveal">
+          <span class="inline-block text-accent text-sm font-semibold tracking-wider uppercase mb-4">Связаться</span>
+          <h2 class="font-heading text-3xl sm:text-4xl lg:text-5xl font-bold mb-6">
+            Готовы запустить <span class="bg-gradient-to-r from-accent to-accent-pink bg-clip-text text-transparent">AI-инфлюенсера?</span>
+          </h2>
+          <p class="text-muted text-lg max-w-xl mx-auto">Расскажите о вашем бренде — мы покажем, как AI-инфлюенсеры могут генерировать выручку для вашего бизнеса.</p>
+        </div>
+
+        <div class="grid lg:grid-cols-5 gap-8 reveal">
+          <!-- Form -->
+          <form action="#" method="POST" class="lg:col-span-3 space-y-5" id="contact-form">
+            <div class="grid sm:grid-cols-2 gap-5">
+              <div>
+                <label for="name" class="block text-sm font-medium mb-2">Ваше имя</label>
+                <input type="text" id="name" name="name" required class="form-input" placeholder="Иван Иванов">
+              </div>
+              <div>
+                <label for="email" class="block text-sm font-medium mb-2">Email</label>
+                <input type="email" id="email" name="email" required class="form-input" placeholder="ivan@brand.com">
+              </div>
+            </div>
+            <div>
+              <label for="brand" class="block text-sm font-medium mb-2">Бренд / Продукт</label>
+              <input type="text" id="brand" name="brand" class="form-input" placeholder="Название вашего бренда или продукта">
+            </div>
+            <div>
+              <label for="budget" class="block text-sm font-medium mb-2">Месячный бюджет <span class="text-muted">(опционально)</span></label>
+              <select id="budget" name="budget" class="form-input">
+                <option value="">Выберите диапазон</option>
+                <option value="3k-5k">$3,000 - $5,000</option>
+                <option value="5k-10k">$5,000 - $10,000</option>
+                <option value="10k+">$10,000+</option>
+                <option value="discuss">Обсудим</option>
+              </select>
+            </div>
+            <div>
+              <label for="message" class="block text-sm font-medium mb-2">Сообщение</label>
+              <textarea id="message" name="message" rows="4" class="form-input resize-none" placeholder="Расскажите о ваших целях..."></textarea>
+            </div>
+            <button type="submit" class="btn-primary w-full py-4 text-base font-semibold">
+              Отправить заявку
+              <svg class="inline-block w-5 h-5 ml-2" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M6 12L3.269 3.126A59.768 59.768 0 0121.485 12 59.77 59.77 0 013.27 20.876L5.999 12zm0 0h7.5"/></svg>
+            </button>
+            <p id="form-status" class="text-center text-sm hidden"></p>
+          </form>
+
+          <!-- Side CTAs -->
+          <div class="lg:col-span-2 flex flex-col gap-5">
+            <a href="#" class="cta-card group">
+              <div class="w-12 h-12 rounded-xl bg-accent/20 flex items-center justify-center mb-4 group-hover:bg-accent/30 transition-colors">
+                <svg class="w-6 h-6 text-accent" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M6.75 3v2.25M17.25 3v2.25M3 18.75V7.5a2.25 2.25 0 012.25-2.25h13.5A2.25 2.25 0 0121 7.5v11.25m-18 0A2.25 2.25 0 005.25 21h13.5A2.25 2.25 0 0021 18.75m-18 0v-7.5A2.25 2.25 0 015.25 9h13.5A2.25 2.25 0 0121 11.25v7.5"/></svg>
+              </div>
+              <h3 class="font-heading font-bold text-lg mb-1">Записаться на звонок</h3>
+              <p class="text-muted text-sm">30-минутный discovery-звонок через Calendly</p>
+            </a>
+
+            <a href="#" class="cta-card group">
+              <div class="w-12 h-12 rounded-xl bg-accent-pink/20 flex items-center justify-center mb-4 group-hover:bg-accent-pink/30 transition-colors">
+                <svg class="w-6 h-6 text-accent-pink" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M8.625 12a.375.375 0 11-.75 0 .375.375 0 01.75 0zm0 0H8.25m4.125 0a.375.375 0 11-.75 0 .375.375 0 01.75 0zm0 0H12m4.125 0a.375.375 0 11-.75 0 .375.375 0 01.75 0zm0 0h-.375M21 12c0 4.556-4.03 8.25-9 8.25a9.764 9.764 0 01-2.555-.337A5.972 5.972 0 015.41 20.97a5.969 5.969 0 01-.474-.065 4.48 4.48 0 00.978-2.025c.09-.457-.133-.901-.467-1.226C3.93 16.178 3 14.189 3 12c0-4.556 4.03-8.25 9-8.25s9 3.694 9 8.25z"/></svg>
+              </div>
+              <h3 class="font-heading font-bold text-lg mb-1">Написать в Telegram</h3>
+              <p class="text-muted text-sm">Быстрый чат — обычно отвечаем в течение часа</p>
+            </a>
+
+            <div class="cta-card bg-gradient-to-br from-accent-deep/20 to-accent-pink/20 border-accent/20">
+              <p class="text-sm text-muted mb-2">Среднее время ответа</p>
+              <p class="font-heading text-3xl font-bold">&lt; 2 часов</p>
+              <p class="text-muted text-sm mt-2">Пн-Пт, 9:00 - 19:00 МСК</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ═══════════════════ FOOTER ═══════════════════ -->
+  <footer class="py-10 border-t border-white/5">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="flex flex-col sm:flex-row items-center justify-between gap-6">
+        <div class="flex items-center gap-3">
+          <div class="w-8 h-8 rounded-lg bg-gradient-to-br from-accent-deep to-accent-pink flex items-center justify-center text-white font-heading font-bold text-sm">AI</div>
+          <span class="font-heading text-sm font-bold">Models Agency</span>
+        </div>
+        <div class="flex items-center gap-6">
+          <a href="#" class="text-muted hover:text-white transition-colors" aria-label="Instagram">
+            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+          </a>
+          <a href="#" class="text-muted hover:text-white transition-colors" aria-label="Telegram">
+            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M11.944 0A12 12 0 000 12a12 12 0 0012 12 12 12 0 0012-12A12 12 0 0012 0a12 12 0 00-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 01.171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.479.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg>
+          </a>
+          <a href="#" class="text-muted hover:text-white transition-colors text-sm">Email</a>
+        </div>
+        <div class="flex items-center gap-4 text-muted text-sm">
+          <a href="#" class="hover:text-white transition-colors">Политика конфиденциальности</a>
+          <span>&copy; 2025 AI Models Agency</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
